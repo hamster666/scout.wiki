@@ -1,7 +1,7 @@
 ## Approach 
 
 - Set up git repo
-- Scaffold angular project with yeoman
+- Scaffold angular project with yeoman for speedy project setup
 - Setup Foursquare app
 - Research type of foursquare request needed - “explore“
 - Research making “userless” requests to foursquare API
@@ -22,5 +22,23 @@
 - Add simple tests 
 
 ## Next steps 
+- Loader for slow response
+- Choose what you’re searching for eg pizza or other things
+- Use reverse proxy to hide client key
+- Highlight clicked marker venue in list
+- Tidy up venue object more in factory
+
+## Reasoning for Angular
+- Quick app dev 
+- Two way data binding
+- Learning opportunity for current work project
+
+## Conclusion 
+- Angular a bit verbose for this 
+- In hindsight would have preferred to use Vue.js
+
+## Further research 
+- when to use $scope and when to use ‘this’? - settled on 'this' for reasons above but need to read more
+- Semantics and accessibility in angular projects
 
 
