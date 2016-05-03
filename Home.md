@@ -6,7 +6,7 @@
 - Research type of foursquare request needed - “explore“
 - Research making “userless” requests to foursquare API
 - Get a return via ajax request in app
-- Add a custom scss sheet
+- Add a custom scss sheet and make it look ~~pretty~~ less ugly
 - Research maps to use with foursquare
 - Add leaflet directive for map http://angular-ui.github.io/ui-leaflet/#!/
 - Add map into dom (using examples for guidance - http://angular-ui.github.io/ui-leaflet/#!/examples/simple-map)
