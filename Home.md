@@ -15,8 +15,8 @@
 - Add markers to show venues on map
 - Add labels to markers 
 - Q. When to use “this” over $scope?
-- Revert to “this” with . Tidier. Easy to see what’s being exposed in view. Don’t need to inject scope.
-- Get test script working with simple test. 
+- Revert to “this” with "controller as". Seems tidier. Easy to see what’s being exposed in view. Don’t need to inject scope
+- Get test scripts working with simple test
 - Add error message for no results
 - Create factory for http request to format data
 - Add simple tests 
