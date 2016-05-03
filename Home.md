@@ -6,7 +6,7 @@
 - Research type of foursquare request needed - “explore“
 - Research making “userless” requests to foursquare API
 - Get a return via ajax request in app
-- Add a custom scss sheet and make it look ~~pretty~~ less ugly
+- Add a custom scss sheet and make it look ~~beautiful~~ less ugly
 - Research maps to use with foursquare
 - Add leaflet directive for map http://angular-ui.github.io/ui-leaflet/#!/
 - Add map into dom (using examples for guidance - http://angular-ui.github.io/ui-leaflet/#!/examples/simple-map)
@@ -15,7 +15,7 @@
 - Add markers to show venues on map
 - Add labels to markers 
 - Q. When to use “this” over $scope?
-- Revert to “this”, controller as. Tidier. Easy to see what’s being exposed in view. Don’t need to inject scope.
+- Revert to “this” with . Tidier. Easy to see what’s being exposed in view. Don’t need to inject scope.
 - Get test script working with simple test. 
 - Add error message for no results
 - Create factory for http request to format data
