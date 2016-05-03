@@ -23,7 +23,8 @@
 
 ## Next steps 
 - Loader for slow response
-- Choose what you’re searching for eg pizza or other things
+- Look at performance
+- Option to choose what you’re searching for eg pizza or other things
 - Use reverse proxy to hide client key
 - Highlight clicked marker venue in list
 - Tidy up venue object more in factory
