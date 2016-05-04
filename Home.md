@@ -13,7 +13,7 @@
 - Update central position on map depending on API return
 - Add basic required validation to form
 - Add markers to show venues on map
-- Add labels to markers 
+- Add labels to markers on map
 - Q. When to use “this” over $scope?
 - Revert to “this” with "controller as". Seems tidier. Easy to see what’s being exposed in view. Don’t need to inject scope
 - Get test scripts working with simple test
