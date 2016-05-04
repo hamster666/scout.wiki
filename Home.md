@@ -1,4 +1,4 @@
-## Approach 
+## Process 
 
 - Set up git repo
 - Scaffold angular project with yeoman for speedy project setup
